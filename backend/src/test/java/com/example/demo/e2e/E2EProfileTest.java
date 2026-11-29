@@ -34,7 +34,7 @@ class E2EProfileTest {
                 .isEqualTo("org.postgresql.Driver")
                 .isNotEqualTo("org.h2.Driver");
         assertThat(environment.getRequiredProperty("spring.jpa.hibernate.ddl-auto"))
-                .isEqualTo("create-drop");
+                .isEqualTo("create");
         assertThat(environment.getRequiredProperty("spring.cache.type")).isEqualTo("redis");
         assertThat(environment.getRequiredProperty("spring.data.redis.host")).isNotBlank();
         assertThat(environment.getRequiredProperty("spring.data.redis.port")).isNotBlank();
