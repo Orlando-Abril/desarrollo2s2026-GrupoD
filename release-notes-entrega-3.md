@@ -22,7 +22,3 @@
 2. `docker compose up -d` dentro de `observability/`.
 3. Operar un par de órdenes y mirar el dashboard en `localhost:3000`.
 
-## Problemas conocidos y pendientes
-
-- El dashboard muestra "No data" hasta que ocurre la primera operación.
-- Las métricas no tienen pantalla en el front: se consultan en Grafana.
